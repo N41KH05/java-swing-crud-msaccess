@@ -1,0 +1,5 @@
+bin/
+*.class
+*.accdb
+*.laccdb
+.settings/
